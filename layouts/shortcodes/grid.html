@@ -2,7 +2,7 @@
 {{ $listName := . }}
 <div class="main">
 	<ul id="og-grid" class="og-grid">
-		{{ $data := index $.Site.Data $listName }}
+		{{ $data := index hugo.Data $listName }}
 		{{ range $data.items }}
 		<li>
 			<a href="{{.url}}" data-largesrc="{{.image}}" data-title="{{.title}}" data-description="{{.description }}"
